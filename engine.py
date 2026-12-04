@@ -1,4 +1,4 @@
-"""Texas Hold'em engine: proper betting rounds, side pots, kicker-aware hand ranking."""
+
 import itertools, os, random, re
 from collections import Counter
 
@@ -33,7 +33,7 @@ def best(cards):
 
 
 def _llm_move(g, p):
-    """Optional LLM brain (set OPENAI_API_KEY). Returns (action, raise_to) or None."""
+    """Optional LLM brain. Returns (action, raise_to) or None."""
     if not os.environ.get("OPENAI_API_KEY"):
         return None
     try:
