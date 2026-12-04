@@ -87,7 +87,6 @@ pip install langchain-openai
 export OPENAI_API_KEY=your-key-here
 ```
 
-> **Security:** Never commit API keys to the repository. Supply them as environment variables or as your hosting platform's secrets.
 
 ## Configuration
 
