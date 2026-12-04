@@ -4,7 +4,7 @@ Multi-Agent Poker is a Texas Hold'em game in which you play against two AI agent
 
 The project brings together a full poker engine, autonomous agents that make decisions with incomplete information, and a web interface that shows the game as it happens.
 
-**🔗 Live Demo:** [Play here](YOUR_LINK_HERE)
+**🔗 Live Demo:** [Play here](https://holdem-royale-jyhi.onrender.com)
 
 ---
 
